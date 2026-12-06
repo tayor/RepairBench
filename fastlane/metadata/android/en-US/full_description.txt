@@ -1,0 +1,15 @@
+RepairBench is an offline-first electronics repair workbench manager built for independent repair technicians and hobbyists to track intake jobs, diagnostic checklists, before/after photo evidence, parts used, and customer receipts.
+
+Key features:
+- Repair ticket workflow from intake and diagnostics through testing and pickup
+- Structured intake checklists and before/after photo evidence logs
+- On-device QR code job-tag generation and scanning (ZXing) for instant bench lookup
+- Parts and labor line-item tracking with printable PDF intake/completion receipts
+- Ticket due-date tracking and configurable in-app backup reminders
+- Portable local database backup and restore
+
+Privacy and permissions:
+- Zero network access: INTERNET and ACCESS_NETWORK_STATE permissions are explicitly removed at build time
+- Camera is used only for capturing repair evidence photos and scanning job QR codes locally
+
+Licensed under the GNU General Public License v3.0 or later.

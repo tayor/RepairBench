@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <cache-path name="pdf_exports" path="pdfs/" />
+    <cache-path name="csv_exports" path="exports/" />
+    <cache-path name="debug_logs" path="logs/" />
+    <files-path name="media_files" path="media/" />
+</paths>

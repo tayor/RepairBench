@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Precision workbench wrench + microchip emblem centered in 66dp safe zone -->
+    <path
+        android:fillColor="#FF38BDF8"
+        android:pathData="M34,30 L74,30 C76.2,30 78,31.8 78,34 L78,74 C78,76.2 76.2,78 74,78 L34,78 C31.8,78 30,76.2 30,74 L30,34 C30,31.8 31.8,30 34,30 Z M36,36 L36,72 L72,72 L72,36 Z" />
+    <!-- Chip pins -->
+    <path
+        android:fillColor="#FFF59E0B"
+        android:pathData="M42,24 h4 v6 h-4 z M52,24 h4 v6 h-4 z M62,24 h4 v6 h-4 z M42,78 h4 v6 h-4 z M52,78 h4 v6 h-4 z M62,78 h4 v6 h-4 z M24,42 h6 v4 h-6 z M24,52 h6 v4 h-6 z M24,62 h6 v4 h-6 z M78,42 h6 v4 h-6 z M78,52 h6 v4 h-6 z M78,62 h6 v4 h-6 z" />
+    <!-- Bold white workbench wrench silhouette inside chip -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M65.8,61.6 L56.7,52.5 C57.8,49.8 57.2,46.6 55.0,44.4 C52.7,42.1 49.2,41.6 46.4,43.0 L51.0,47.6 L47.6,51.0 L43.0,46.4 C41.6,49.2 42.1,52.7 44.4,55.0 C46.6,57.2 49.8,57.8 52.5,56.7 L61.6,65.8 C62.4,66.6 63.7,66.6 64.5,65.8 L65.8,64.5 C66.6,63.7 66.6,62.4 65.8,61.6 Z" />
+</vector>

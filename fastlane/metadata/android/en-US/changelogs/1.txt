@@ -1,0 +1,4 @@
+Initial 1.0.0 release of RepairBench:
+- Offline repair ticket manager with intake checklists and photo evidence
+- QR code job lookup, PDF receipts, and portable local backups
+- Zero network permissions

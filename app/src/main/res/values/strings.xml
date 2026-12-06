@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RepairBench</string>
+    <string name="nav_workbench">Workbench</string>
+    <string name="nav_customers">Customers</string>
+    <string name="nav_reports">Ledger</string>
+    <string name="action_new_ticket">New Ticket</string>
+    <string name="action_scan_qr">Scan QR</string>
+    <string name="action_settings">Settings</string>
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_done">Done</string>
+    <string name="action_print">Print</string>
+    <string name="action_share">Share</string>
+    <string name="action_export">Export</string>
+    <string name="action_restore">Restore</string>
+    <string name="search_placeholder">Search ticket #, customer, phone, model, IMEI…</string>
+    <string name="offline_badge">100% Offline • Local Only</string>
+    <string name="onboarding_title">Welcome to RepairBench</string>
+    <string name="onboarding_subtitle">Fast, offline-first workbench management. Zero accounts, zero cloud lock-in.</string>
+    <string name="empty_workbench_title">Workbench is clear</string>
+    <string name="empty_workbench_desc">Tap New Ticket to check in a device with photos, condition checklist, and instant QR receipt.</string>
+    <string name="empty_customers_title">No customers yet</string>
+    <string name="empty_customers_desc">Customers are automatically added when you check in their devices, or add one directly below.</string>
+    <string name="backup_warning_title">Your data lives locally on this device</string>
+    <string name="backup_warning_desc">RepairBench has zero internet permission. Export a portable .repairbench.zip backup periodically to protect shop records.</string>
+</resources>
